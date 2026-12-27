@@ -1,4 +1,4 @@
-### Deployment of Load Balanced Web App
+### Deployment of Docker based Load Balanced Web App
 ##### a load-balanced web application with nginx
 
 #### Tech Stack
